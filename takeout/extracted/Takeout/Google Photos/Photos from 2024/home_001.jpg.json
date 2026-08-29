@@ -1,0 +1,16 @@
+{
+  "title": "home_001.jpg",
+  "description": "",
+  "photoTakenTime": {
+    "timestamp": "1704974400",
+    "formatted": "2024-01-11T12:00:00+00:00"
+  },
+  "geoData": {
+    "latitude": 0.0,
+    "longitude": 0.0,
+    "altitude": 0.0
+  },
+  "favorited": false,
+  "trashed": false,
+  "albums": []
+}

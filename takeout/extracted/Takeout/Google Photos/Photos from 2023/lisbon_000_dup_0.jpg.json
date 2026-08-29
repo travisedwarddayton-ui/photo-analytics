@@ -1,0 +1,20 @@
+{
+  "title": "lisbon_000_dup_0.jpg",
+  "description": "Lisbon dup",
+  "photoTakenTime": {
+    "timestamp": "1681293660",
+    "formatted": "2023-04-12T10:01:00+00:00"
+  },
+  "geoData": {
+    "latitude": 38.7223,
+    "longitude": -9.1393,
+    "altitude": 0.0
+  },
+  "favorited": false,
+  "trashed": false,
+  "albums": [
+    {
+      "title": "Lisbon 2023"
+    }
+  ]
+}

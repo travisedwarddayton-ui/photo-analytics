@@ -1,0 +1,20 @@
+{
+  "title": "madrid_000.jpg",
+  "description": "Madrid trip",
+  "photoTakenTime": {
+    "timestamp": "1684573200",
+    "formatted": "2023-05-20T09:00:00+00:00"
+  },
+  "geoData": {
+    "latitude": 40.44738192518328,
+    "longitude": -3.6839860605011774,
+    "altitude": 0.0
+  },
+  "favorited": false,
+  "trashed": false,
+  "albums": [
+    {
+      "title": "Spain 2023"
+    }
+  ]
+}

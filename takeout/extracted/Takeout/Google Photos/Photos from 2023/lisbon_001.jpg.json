@@ -1,0 +1,20 @@
+{
+  "title": "lisbon_001.jpg",
+  "description": "Lisbon trip",
+  "photoTakenTime": {
+    "timestamp": "1681297200",
+    "formatted": "2023-04-12T11:00:00+00:00"
+  },
+  "geoData": {
+    "latitude": 38.699802931836906,
+    "longitude": -9.166978926185118,
+    "altitude": 0.0
+  },
+  "favorited": false,
+  "trashed": false,
+  "albums": [
+    {
+      "title": "Lisbon 2023"
+    }
+  ]
+}
